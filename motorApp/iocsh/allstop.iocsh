@@ -7,4 +7,4 @@
 
 #- Allstop, alldone
 dbLoadRecords("$(MOTOR)/db/motorUtil.db", "P=$(PREFIX)")
-doAfterIocInit("motorUtilInit('$(PREFIX)')")
+afterIocRunning("motorUtilInit('$(PREFIX)')")
