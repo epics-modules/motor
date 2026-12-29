@@ -1,5 +1,14 @@
 # Motor Releases
 
+## __R7-5 (2027-01-XX)__
+R7-5 is a release based on the master branch.
+
+### Changes since R7-4
+
+#### New features
+* Pull request [#251](https://github.com/epics-modules/motor/pull/251): [Mark Rivers](https://github.com/MarkRivers) Allow negative values of JVEL, simplifies velocity control particularly with PID
+* Pull request [#248](https://github.com/epics-modules/motor/pull/248): [Mark Rivers](https://github.com/MarkRivers) Adds support for position compare output (PCO)to the asynMotorController and asynMotorAxis base classes
+
 ## __R7-4 (2026-03-09)__
 R7-4 is a release based on the master branch.
 
